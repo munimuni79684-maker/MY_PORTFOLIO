@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>P.M. Muniyappan | Data Analyst</title>
+  <meta name="description" content="Portfolio of P.M. Muniyappan — an aspiring Data Analyst from Chennai, Tamil Nadu. Skilled in Python, SQL, Excel, Power BI, and web technologies. Fresh eyes. Deep insights. Data-driven decisions." />
+  <meta name="keywords" content="P.M. Muniyappan, Muniyappan, Data Analyst, Python, SQL, Power BI, Excel, Portfolio, Chennai, Fresher" />
+  <meta name="author" content="P.M. Muniyappan" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="P.M. Muniyappan | Data Analyst" />
+  <meta property="og:description" content="Aspiring Data Analyst — Fresh eyes. Deep insights. Data-driven decisions." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Sans Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Devicons for skill logos -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Particle Canvas Background -->
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Home">
+        <span class="logo-bracket">&lt;</span>Muniyappan<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="resume.pdf" download class="nav-btn"><i class="fas fa-download"></i> Download CV</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-orbs" aria-hidden="true">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+    </div>
+    <div class="hero-container">
+      <!-- Left: Profile & Intro -->
+      <div class="hero-left">
+        <div class="avatar-wrapper">
+          <div class="avatar-ring"></div>
+          <!-- Default avatar icon when no photo -->
+          <div class="avatar-placeholder" id="hero-img">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <div class="avatar-status">
+            <span class="status-dot"></span> Open to Work
+          </div>
+        </div>
+        <div class="hero-intro">
+          <p class="hero-greeting">👋 Hello World, I'm</p>
+          <h1 class="hero-name">P.M. Muniyappan</h1>
+          <p class="hero-role">Data Analyst</p>
+          <p class="hero-tagline">Fresh eyes. Deep insights. Data-driven decisions. 📊<br/>Transforming raw data into powerful stories that drive business growth.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn-primary"><i class="fas fa-rocket"></i> View My Work</a>
+            <a href="#contact" class="btn-secondary"><i class="fas fa-envelope"></i> Hire Me</a>
+          </div>
+          <div class="hero-social">
+            <a href="https://www.linkedin.com/home" target="_blank" class="social-icon" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/" target="_blank" class="social-icon" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="mailto:munimuni79684@gmail.com" class="social-icon" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Code Editor Card -->
+      <div class="hero-right">
+        <div class="code-editor-card">
+          <div class="editor-topbar">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="editor-title">muniyappan.py</span>
+          </div>
+          <div class="editor-body">
+            <pre class="code-line"><span class="c-kw">class</span> <span class="c-cls">DataAnalyst</span>:</pre>
+            <pre class="code-line">    <span class="c-kw">def</span> <span class="c-fn">__init__</span>(<span class="c-param">self</span>):</pre>
+            <pre class="code-line">        self.name = <span class="c-str">"P.M. Muniyappan"</span></pre>
+            <pre class="code-line">        self.role = <span class="c-str">"<span id="typed-role"></span><span class="cursor-blink">|</span>"</span></pre>
+            <pre class="code-line">        self.location = <span class="c-str">"Chennai, TN"</span></pre>
+            <pre class="code-line">        self.email = <span class="c-str">"munimuni79684@gmail.com"</span></pre>
+            <pre class="code-line">        self.open_to_work = <span class="c-bool">True</span></pre>
+            <pre class="code-line"></pre>
+            <pre class="code-line">    skills = [</pre>
+            <pre class="code-line">        <span class="c-str">"Python"</span>, <span class="c-str">"SQL"</span>, <span class="c-str">"Excel"</span>,</pre>
+            <pre class="code-line">        <span class="c-str">"Power BI"</span>, <span class="c-str">"JavaScript"</span></pre>
+            <pre class="code-line">    ]</pre>
+          </div>
+        </div>
+        <!-- Stats Row -->
+        <div class="hero-stats">
+          <div class="stat-item glass-card">
+            <span class="stat-number" data-target="3">0</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-item glass-card">
+            <span class="stat-number" data-target="8">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat-item glass-card">
+            <span class="stat-number" data-target="500">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Hours Coding</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about" id="about">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">// about me</span>
+        <h2 class="section-title">Who <span class="gradient-text">Am I?</span></h2>
+        <p class="section-subtitle">A quick peek into my journey</p>
+      </div>
+      <div class="about-content">
+        <div class="about-card glass-card">
+          <div class="about-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>Education</h3>
+          <p>A dedicated learner from Chennai, Tamil Nadu — driven by curiosity and a deep passion for data analytics, visualization, and finding patterns that matter.</p>
+        </div>
+        <div class="about-card glass-card">
+          <div class="about-icon"><i class="fas fa-chart-pie"></i></div>
+          <h3>What I Do</h3>
+          <p>I analyze complex datasets, build interactive dashboards with Power BI, write clean Python & SQL scripts, and turn numbers into compelling business narratives.</p>
+        </div>
+        <div class="about-card glass-card">
+          <div class="about-icon"><i class="fas fa-bullseye"></i></div>
+          <h3>My Goal</h3>
+          <p>To join an innovative organization where I can leverage data to drive real-world impact, continuously upskill, and grow as a professional data analyst.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section class="projects" id="projects">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">// my work</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">Here are some of the projects I've built to sharpen my analytical skills</p>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project 1: Sales Dashboard -->
+        <article class="project-card" id="card1">
+          <div class="card-inner">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" alt="Sales Analytics Dashboard" loading="lazy" />
+              <div class="card-overlay">
+                <a href="#" class="overlay-btn" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                <a href="https://github.com/" class="overlay-btn" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+            <div class="card-content">
+              <div class="card-tags">
+                <span class="tag">Power BI</span><span class="tag">Excel</span><span class="tag">SQL</span>
+              </div>
+              <h3 class="card-title">Sales Analytics Dashboard</h3>
+              <p class="card-desc">An interactive Power BI dashboard analyzing retail sales data with KPIs, trend analysis, regional breakdowns, and dynamic filters for data-driven decision making.</p>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </article>
+
+        <!-- Project 2: Customer Churn Analysis -->
+        <article class="project-card" id="card2">
+          <div class="card-inner">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80" alt="Customer Churn Analysis" loading="lazy" />
+              <div class="card-overlay">
+                <a href="#" class="overlay-btn" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                <a href="https://github.com/" class="overlay-btn" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+            <div class="card-content">
+              <div class="card-tags">
+                <span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span>
+              </div>
+              <h3 class="card-title">Customer Churn Analysis</h3>
+              <p class="card-desc">A Python-based exploratory data analysis project identifying churn patterns, feature correlations, and actionable retention strategies using Pandas and Matplotlib.</p>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </article>
+
+        <!-- Project 3: E-Commerce Data Pipeline -->
+        <article class="project-card" id="card3">
+          <div class="card-inner">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80" alt="E-Commerce Data Pipeline" loading="lazy" />
+              <div class="card-overlay">
+                <a href="#" class="overlay-btn" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                <a href="https://github.com/" class="overlay-btn" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+            <div class="card-content">
+              <div class="card-tags">
+                <span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Excel</span>
+              </div>
+              <h3 class="card-title">E-Commerce Data Pipeline</h3>
+              <p class="card-desc">An end-to-end data pipeline that extracts, transforms, and loads e-commerce transaction data using SQL and Python to generate automated weekly performance reports.</p>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section class="skills" id="skills">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">// my toolkit</span>
+        <h2 class="section-title">Skills &amp; <span class="gradient-text">Technologies</span></h2>
+        <p class="section-subtitle">The tools and technologies I use to turn data into insights</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Data Analysis -->
+        <div class="skill-category glass-card">
+          <h3 class="category-title"><i class="fas fa-chart-bar"></i> Data & Analytics</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <i class="devicon-python-plain colored"></i><span>Python</span>
+            </div>
+            <div class="skill-item">
+              <i class="fas fa-database" style="font-size:1.8rem;color:#00758f;"></i><span>SQL</span>
+            </div>
+            <div class="skill-item">
+              <i class="fas fa-file-excel" style="font-size:1.8rem;color:#217346;"></i><span>Excel</span>
+            </div>
+            <div class="skill-item">
+              <i class="fas fa-chart-pie" style="font-size:1.8rem;color:#f2c811;"></i><span>Power BI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frontend -->
+        <div class="skill-category glass-card">
+          <h3 class="category-title"><i class="fas fa-palette"></i> Frontend</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <i class="devicon-html5-plain colored"></i><span>HTML5</span>
+            </div>
+            <div class="skill-item">
+              <i class="devicon-css3-plain colored"></i><span>CSS3</span>
+            </div>
+            <div class="skill-item">
+              <i class="devicon-javascript-plain colored"></i><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Python Libraries -->
+        <div class="skill-category glass-card">
+          <h3 class="category-title"><i class="fas fa-flask"></i> Python Libraries</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <i class="devicon-pandas-original colored"></i><span>Pandas</span>
+            </div>
+            <div class="skill-item">
+              <i class="devicon-numpy-original colored"></i><span>NumPy</span>
+            </div>
+            <div class="skill-item">
+              <i class="fas fa-chart-area" style="font-size:1.8rem;color:#11557c;"></i><span>Matplotlib</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-category glass-card">
+          <h3 class="category-title"><i class="fas fa-tools"></i> Tools</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <i class="devicon-git-plain colored"></i><span>Git</span>
+            </div>
+            <div class="skill-item">
+              <i class="devicon-github-original colored"></i><span>GitHub</span>
+            </div>
+            <div class="skill-item">
+              <i class="devicon-vscode-plain colored"></i><span>VS Code</span>
+            </div>
+            <div class="skill-item">
+              <i class="devicon-jupyter-plain colored"></i><span>Jupyter</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact" id="contact">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">// get in touch</span>
+        <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+        <p class="section-subtitle">Have an opportunity or a dataset to analyze? Let's talk!</p>
+      </div>
+      <div class="contact-wrapper">
+
+        <!-- Left: Info + Emoji -->
+        <div class="contact-info glass-card">
+          <div class="contact-emoji-wrapper" aria-hidden="true">
+            <div class="floating-emoji">📊</div>
+            <div class="floating-emoji delay1">🚀</div>
+            <div class="floating-emoji delay2">🐍</div>
+            <div class="floating-emoji delay3">✨</div>
+          </div>
+          <h3>Let's Turn Data into Decisions!</h3>
+          <p>I'm actively looking for opportunities where I can apply my analytical skills, learn from real-world datasets, and grow as a data professional. Let's connect!</p>
+          <div class="contact-details">
+            <a href="mailto:munimuni79684@gmail.com" class="contact-detail-item">
+              <i class="fas fa-envelope"></i>
+              <span>munimuni79684@gmail.com</span>
+            </a>
+            <a href="tel:+916383740301" class="contact-detail-item">
+              <i class="fas fa-phone"></i>
+              <span>+91 6383740301</span>
+            </a>
+            <div class="contact-detail-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Chennai, Tamil Nadu</span>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://www.linkedin.com/home" target="_blank" class="social-badge linkedin">
+              <i class="fab fa-linkedin-in"></i> LinkedIn
+            </a>
+            <a href="https://github.com/" target="_blank" class="social-badge github">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <form class="contact-form glass-card" id="contact-form">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Rahul Sharma" required />
+          </div>
+          <div class="form-group">
+            <label for="mobile">Mobile Number</label>
+            <input type="tel" id="mobile" name="mobile" placeholder="e.g. +91 98765 43210" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="e.g. recruiter@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about the opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn-submit" id="submit-btn">
+            <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+          </button>
+          <p class="form-success" id="form-success">✅ Message sent! I'll get back to you soon.</p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="logo-bracket">&lt;</span>Muniyappan<span class="logo-bracket">/&gt;</span>
+          <p>Aspiring Data Analyst from Chennai, Tamil Nadu. Passionate about turning raw data into actionable insights that drive meaningful decisions.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-connect">
+          <h4>Connect</h4>
+          <div class="footer-socials">
+            <a href="https://www.linkedin.com/home" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="mailto:munimuni79684@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="tel:+916383740301" aria-label="Phone"><i class="fas fa-phone"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 P.M. Muniyappan. Crafted with <span class="heart">❤️</span> &amp; lots of ☕</p>
+        <p>Built with HTML, CSS &amp; JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
